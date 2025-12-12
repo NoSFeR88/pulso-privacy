@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account - PULSO Fitness Tracker</title>
+    <style>
+        :root {
+            --primary: #EF4444;
+            --bg: #1a1a1a;
+            --text: #f5f5f5;
+            --text-muted: #a0a0a0;
+            --danger: #DC2626;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: var(--primary);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.3rem;
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-muted);
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            color: var(--text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        strong {
+            color: var(--text);
+        }
+
+        .warning-box {
+            background: rgba(220, 38, 38, 0.15);
+            border-left: 4px solid var(--danger);
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .warning-box h3 {
+            color: var(--danger);
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        .steps {
+            background: rgba(239, 68, 68, 0.1);
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+
+        .steps ol {
+            margin-left: 1.5rem;
+        }
+
+        .steps li {
+            color: var(--text);
+            margin-bottom: 1rem;
+            padding-left: 0.5rem;
+        }
+
+        .contact {
+            background: rgba(239, 68, 68, 0.1);
+            border-left: 3px solid var(--primary);
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        .btn-danger {
+            display: inline-block;
+            background: var(--danger);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 1rem;
+            transition: background 0.3s;
+        }
+
+        .btn-danger:hover {
+            background: #B91C1C;
+        }
+
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #333;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        a {
+            color: var(--primary);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo">💪</div>
+    <h1>Delete Your PULSO Account</h1>
+
+    <p>We're sorry to see you go. This page explains how to delete your PULSO account and what data will be removed.</p>
+
+    <div class="warning-box">
+        <h3>⚠️ Warning: This action is permanent</h3>
+        <p>Deleting your account will permanently remove all your data. This action <strong>cannot be undone</strong>.</p>
+    </div>
+
+    <h2>What will be deleted</h2>
+    <ul>
+        <li><strong>Workout history</strong> - All your logged workouts</li>
+        <li><strong>Statistics</strong> - Calories burned, duration trends, progress data</li>
+        <li><strong>Achievements</strong> - All badges, streaks, and points</li>
+        <li><strong>Custom templates</strong> - Any workout routines you created</li>
+        <li><strong>Profile information</strong> - Name, email, preferences</li>
+        <li><strong>Cloud synced data</strong> - Data stored in Firebase</li>
+    </ul>
+
+    <h2>What will NOT be deleted</h2>
+    <ul>
+        <li>Anonymized analytics data (cannot be linked back to you)</li>
+        <li>Data required for legal compliance (if any)</li>
+    </ul>
+
+    <h2>How to Delete Your Account</h2>
+
+    <div class="steps">
+        <p><strong>Option 1: Delete from the App</strong></p>
+        <ol>
+            <li>Open <strong>PULSO</strong> app on your device</li>
+            <li>Go to <strong>Profile</strong> tab (bottom right)</li>
+            <li>Tap on <strong>Settings</strong> (gear icon)</li>
+            <li>Scroll down to <strong>Account</strong> section</li>
+            <li>Tap <strong>"Delete Account"</strong></li>
+            <li>Confirm your decision by typing "DELETE"</li>
+            <li>Your account will be permanently deleted</li>
+        </ol>
+    </div>
+
+    <div class="steps">
+        <p><strong>Option 2: Request via Email</strong></p>
+        <ol>
+            <li>Send an email to <a href="mailto:privacy@ecosistema-ritmo.com">privacy@ecosistema-ritmo.com</a></li>
+            <li>Subject: <strong>"Account Deletion Request - PULSO"</strong></li>
+            <li>Include the email address associated with your account</li>
+            <li>We will process your request within <strong>30 days</strong></li>
+            <li>You will receive a confirmation email once completed</li>
+        </ol>
+    </div>
+
+    <h2>After Deletion</h2>
+    <p>Once your account is deleted:</p>
+    <ul>
+        <li>You will be automatically signed out of the app</li>
+        <li>You can continue using PULSO without an account (local data only)</li>
+        <li>If you create a new account later, you will start fresh with no previous data</li>
+    </ul>
+
+    <div class="contact">
+        <h2>Need Help?</h2>
+        <p>If you have questions about account deletion or your data, contact us:</p>
+        <ul>
+            <li><strong>Email</strong>: <a href="mailto:privacy@ecosistema-ritmo.com">privacy@ecosistema-ritmo.com</a></li>
+            <li><strong>Response time</strong>: Within 48 hours</li>
+        </ul>
+    </div>
+
+    <p style="margin-top: 2rem;">
+        <a href="mailto:privacy@ecosistema-ritmo.com?subject=Account%20Deletion%20Request%20-%20PULSO" class="btn-danger">
+            Request Account Deletion via Email
+        </a>
+    </p>
+
+    <div class="footer">
+        <p><a href="index.html">← Back to Privacy Policy</a></p>
+        <p>&copy; 2024 Ecosistema RITMO. All rights reserved.</p>
+    </div>
+</body>
+</html>
